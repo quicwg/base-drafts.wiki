@@ -1,3 +1,6 @@
+**NB** _As of 2025-06-09 the wiki is archived and these pages are no longer actively maintained._
+ _Please see https://github.com/quicwg/quicwg.github.io for a better source of ancilliary information to form QUIC WG documents._
+
 [Issue #2928](https://github.com/quicwg/base-drafts/issues/2928) explains that in order to deal with "post quantum" crypto, we should be able to carry Client Hello
 messages that are too large to fit in a single packet. To test support to that feature, we need to create
 client hello packets that do not fit in one packet. This can be achieved by sending a large Transport Parameter. [We've reserved 0x173E for this purpose](https://github.com/quicwg/base-drafts/wiki/Temporary-IANA-Registry). The transport parameter is defined as such:
