@@ -1,3 +1,6 @@
+**NB** _As of 2025-06-09 the wiki is archived and these pages are no longer actively maintained._
+ _Please see https://github.com/quicwg/quicwg.github.io for a better source of ancilliary information to form QUIC WG documents._
+
 The original QUIC transport drafts, up to version -06, specified a possibility to encode time stamps as part of the ACK format. This time stamp specification did not see wide adoption -- most early implementations just set the number of included time stamps to zero. This outlined an underlying problem with the time stamp specification: usage of time stamps requires cooperation between sender and receivers. This cooperation requires agreement on a strategy on how and why to use time stamps. This agreement needs to be materialized by an explicit negotiation.
 
 # One-way delays
