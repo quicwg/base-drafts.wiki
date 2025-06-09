@@ -1,3 +1,6 @@
+**NB** _As of 2025-06-09 the wiki is archived and these pages are no longer actively maintained._
+ _Please see https://github.com/quicwg/quicwg.github.io for a better source of ancilliary information to form QUIC WG documents._
+
 The key rotation operates with a call to HKDF, using the label `traffic upd` and the prefix `tls13 ` as specified in section 7.2 of [RFC8446](https://datatracker.ietf.org/doc/rfc8446/?include_text=1). The transform depends on the negotiated cipher suite, and specifically on the hash function specified in that suite.
 
 Here are 2 sets of test vectors used by Picoquic. 
