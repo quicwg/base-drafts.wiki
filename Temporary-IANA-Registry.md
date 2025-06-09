@@ -1,3 +1,6 @@
+**NB** _As of 2025-06-09 the wiki is archived and these pages are no longer actively maintained._
+ _Please see https://github.com/quicwg/quicwg.github.io for a better source of ancilliary information to form QUIC WG documents._
+
 The IANA tables now exist, please register codepoints with IANA.
 
 QUIC: https://www.iana.org/assignments/quic/quic.xhtml<br>
