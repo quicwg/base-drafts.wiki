@@ -1,3 +1,6 @@
+**NB** _As of 2025-06-09 the wiki is archived and these pages are no longer actively maintained._
+ _Please see https://github.com/quicwg/quicwg.github.io for a better source of ancilliary information to form QUIC WG documents._
+
 This page is meant to record the draft versions which are in general use on the internet. Please indicate any helpful additional information -- do users need to activate a special flag to use QUIC? are there sunset dates for versions? etc.
 
 # Clients
