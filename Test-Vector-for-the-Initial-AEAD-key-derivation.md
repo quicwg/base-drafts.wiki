@@ -1,3 +1,6 @@
+**NB** _As of 2025-06-09 the wiki is archived and these pages are no longer actively maintained._
+ _Please see https://github.com/quicwg/quicwg.github.io for a better source of ancilliary information to form QUIC WG documents._
+
 In the early drafts, the clear text messages of Quic were protected by an FNV1A
 checksum. Draft-07 replaces that by AEAD encryption, in which the keys are derived
 from a version specific salt combined with the initial connection ID. Then draft-09
