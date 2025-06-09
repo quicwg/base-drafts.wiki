@@ -1,3 +1,6 @@
+**NB** _As of 2025-06-09 the wiki is archived and these pages are no longer actively maintained._
+ _Please see https://github.com/quicwg/quicwg.github.io for a better source of ancilliary information to form QUIC WG documents._
+
 - Features in [2nd implementation draft](https://github.com/quicwg/base-drafts/wiki/2nd-Implementation-Draft)
 
 - Update to draft-08 and TLS 1.3 -22
