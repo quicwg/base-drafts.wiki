@@ -1,3 +1,6 @@
+**NB** _As of 2025-06-09 the wiki is archived and these pages are no longer actively maintained._
+ _Please see https://github.com/quicwg/quicwg.github.io for a better source of ancilliary information to form QUIC WG documents._
+
 # Introduction
 Explicit Congestion Notification (ECN) support in transport protocols 
 is a fundamental feature that
