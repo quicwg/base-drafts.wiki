@@ -1,3 +1,6 @@
+**NB** _As of 2025-06-09 the wiki is archived and these pages are no longer actively maintained._
+ _Please see https://github.com/quicwg/quicwg.github.io for a better source of ancilliary information to form QUIC WG documents._
+
 # Overview
 
 For [IETF 110 hackathon](https://trac.ietf.org/trac/ietf/meeting/wiki/110hackathon) we will attempt to do some QUIC performance testing across different implementations that support the QUIC [perf protocol](https://tools.ietf.org/html/draft-banks-quic-performance). Primarily we will be testing single connection, single (bidirectional) stream throughput (probably upload and download) performance scenarios. Other scenarios may be tested if there is time and/or interest.
