@@ -1,3 +1,6 @@
+**NB** _As of 2025-06-09 the wiki is archived and these pages are no longer actively maintained._
+ _Please see https://github.com/quicwg/quicwg.github.io for a better source of ancilliary information to form QUIC WG documents._
+
 This document describes the next set of features to implement after we have reached the point of diminishing returns on the [First Implementation](https://github.com/quicwg/base-drafts/wiki/1st-Implementation-Draft).
 
 The first implementation focused on the basic handshake. The second will add additional handshake features and support a rudimentary application to exercise the stream infrastructure.
