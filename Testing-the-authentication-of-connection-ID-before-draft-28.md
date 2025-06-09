@@ -1,3 +1,6 @@
+**NB** _As of 2025-06-09 the wiki is archived and these pages are no longer actively maintained._
+ _Please see https://github.com/quicwg/quicwg.github.io for a better source of ancilliary information to form QUIC WG documents._
+
 [PR #3499](https://github.com/quicwg/base-drafts/pull/3499/files) introduces two new transport parameters:
 
 * `handshake_connection_id`, set by each peer as source CID of Initial packets
