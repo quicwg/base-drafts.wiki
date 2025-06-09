@@ -1,3 +1,6 @@
+**NB** _As of 2025-06-09 the wiki is archived and these pages are no longer actively maintained._
+ _Please see https://github.com/quicwg/quicwg.github.io for a better source of ancilliary information to form QUIC WG documents._
+
 This page collects the results of an informal survey of implementations' approaches to MTU matters. It captures what default size an implementation picks to start, whether they support (DPL)PMTUD, and whether they advertise a max_udp_payload_size to their peer. Many implementations support configurability of these options, so the values may not represent any specific deployment.
 
 | Implementation | Default start packet size | (DPL)PMTUD supported | Default max_udp_payload_size |
